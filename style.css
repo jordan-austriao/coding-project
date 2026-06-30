@@ -1,0 +1,13 @@
+h1 {color:pink;
+font-size: 300%;
+  border-radius: 10%;}
+#titleID {border: black solid 1px;}
+
+p {font-size:150%;}
+
+button {background-color: #000000;
+  color:white;}
+h1 {
+  position: sticky;
+  top: 5px;
+  text-align: center;}
