@@ -1,4 +1,4 @@
-h1 {color:pink;
+h1 {color:blue;
 font-size: 300%;
   border-radius: 10%;}
 #titleID {border: black solid 1px;}
@@ -11,3 +11,6 @@ h1 {
   position: sticky;
   top: 5px;
   text-align: center;}
+
+<script src="script.js"></script>
+<link rel="stylesheet"href="style.css">
